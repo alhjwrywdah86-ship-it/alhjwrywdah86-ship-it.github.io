@@ -1,1 +1,8 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.waddah.almuallimai",
+    "sha256_cert_fingerprints": ["DF:D9:E8:B6:39:0D:BB:46:A0:A6:99:FC:77:4E:69:DB:1F:99:52:78:B9:AD:7C:9E:61:23:7E:FF:97:9C:07:9C"]
+  }
+}]
