@@ -14,5 +14,13 @@
       "package_name": "com.waddah.atharai",
       "sha256_cert_fingerprints": ["27:10:1C:EC:A9:0D:80:B5:87:39:F1:8C:E3:1A:AB:73:FD:8B:53:7A:03:7B:0F:C9:3D:0C:E1:32:E6:3D:10:6A"]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.waddah.nourkids",
+      "sha256_cert_fingerprints": ["D9:6D:6A:5E:80:17:44:67:8C:70:18:F5:79:BB:21:B7:25:E3:65:DD:88:06:D2:69:DA:26:CD:10:A0:05:85:87"]
+    }
   }
 ]
