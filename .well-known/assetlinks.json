@@ -22,5 +22,13 @@
       "package_name": "com.waddah.nourkids",
       "sha256_cert_fingerprints": ["D9:6D:6A:5E:80:17:44:67:8C:70:18:F5:79:BB:21:B7:25:E3:65:DD:88:06:D2:69:DA:26:CD:10:A0:05:85:87"]
     }
-  }
-]
+  }, 
+{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.waddah.digitalfreedom",
+        "sha256_cert_fingerprints": ["5A:75:9F:5F:B0:E2:A5:5A:90:86:57:20:6D:3E:B6:7D:10:93:55:1A:63:27:00:28:1A:7F:95:E3:77:F1:BB:9A"]
+      }
+    }
+  ] 
